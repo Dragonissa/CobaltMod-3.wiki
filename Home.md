@@ -1,1 +1,1 @@
-Welcome to the CobaltMod-2 wiki!
+Welcome to the CobaltMod-3 wiki!
