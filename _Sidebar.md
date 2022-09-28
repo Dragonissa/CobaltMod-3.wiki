@@ -1,4 +1,4 @@
-* [Home](https://github.com/Dragonisser/CobaltMod-2/wiki)
+* [Home](/wiki)
 
 * [Blocks](https://github.com/Dragonisser/CobaltMod-2/wiki/Blocks)
   * [Nature](https://github.com/Dragonisser/CobaltMod-2/wiki/Blocks-Nature)
