@@ -10,5 +10,4 @@
   * [Biomes](https://github.com/Dragonisser/CobaltMod-3/wiki/Biomes)
   * [Travelling](https://github.com/Dragonisser/CobaltMod-3/wiki/Travelling)
 
-* [Download](https://minecraft.curseforge.com/projects/cobalt-mod-think-blue)
-* [Forum Thread](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/wip-mods/1294004-1-12-2-forge-cobalt-mod-think-blue)
+* [Download](https://modrinth.com/mod/cobalt-mod)
